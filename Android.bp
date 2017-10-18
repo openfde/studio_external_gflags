@@ -22,11 +22,3 @@ cc_library_static {
     ],
     defaults: [ "libgflags_defaults" ],
 }
-
-cc_library_static {
-    name: "libgflags_nothreads",
-    cflags: [
-        "-DNO_THREADS",
-    ],
-    defaults: [ "libgflags_defaults" ],
-}
