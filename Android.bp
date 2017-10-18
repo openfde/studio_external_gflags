@@ -1,5 +1,5 @@
-cc_defaults {
-    name: "libgflags_defaults",
+cc_library_static {
+    name: "libgflags",
     host_supported: true,
     srcs: [
         "src/gflags.cc",
@@ -14,20 +14,7 @@ cc_defaults {
     export_include_dirs: [
         "android",
     ],
-}
-
-cc_library_static {
-    name: "libgflags",
     cflags: [
         "-DHAVE_PTHREAD",
     ],
-    defaults: [ "libgflags_defaults" ],
-}
-
-cc_library_static {
-    name: "libgflags_nothreads",
-    cflags: [
-        "-DNO_THREADS",
-    ],
-    defaults: [ "libgflags_defaults" ],
 }
