@@ -1,0 +1,9 @@
+Code-Review+2: Tomasz Wiszkowski <ender@google.com>
+Verified+1: Greg Hartman <ghartman@google.com>
+Autosubmit+1: Greg Hartman <ghartman@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 11 Dec 2017 21:46:32 +0000
+Reviewed-on: https://android-review.googlesource.com/564368
+Project: platform/external/gflags
+Branch: refs/heads/master
