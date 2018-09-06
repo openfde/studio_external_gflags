@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Greg Hartman <ghartman@google.com>
+Verified+1: Chih-hung Hsieh <chh@google.com>
+Submitted-by: Chih-hung Hsieh <chh@google.com>
+Submitted-at: Thu, 06 Sep 2018 02:14:47 +0000
+Reviewed-on: https://android-review.googlesource.com/748409
+Project: platform/external/gflags
+Branch: refs/heads/master
