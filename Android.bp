@@ -21,4 +21,8 @@ cc_library {
     export_include_dirs: [
         "android",
     ],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.gki.*",
+    ],
 }
