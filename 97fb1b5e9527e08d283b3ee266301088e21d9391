@@ -33,6 +33,24 @@
       "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0093a78_6c680f3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-08-07T00:59:25Z",
+      "side": 1,
+      "message": "It is needed for parsing command line flags in binaries in APEXes; in particular, this CL:1371832. (The build wasn\u0027t broken because I haven\u0027t use it in any APEXes yet.)\n\nIn fact, I only need the static version of it to be APEX available. Colin/Dan, perhaps there is an option to do it? Then, I don\u0027t care about API/ABI changes to it.\n\nIf you still think it is not a good idea, I can manually parse command line args in update_engine_stable_client.",
+      "parentUuid": "05841c91_2da3ad0f",
+      "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
