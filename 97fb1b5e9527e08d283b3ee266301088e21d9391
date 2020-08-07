@@ -51,6 +51,24 @@
       "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff62e09f_cd79c851",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-07T01:50:41Z",
+      "side": 1,
+      "message": "You can put it inside a static: {} clause to only make the static version available to apexes, if Elliott agrees.",
+      "parentUuid": "b0093a78_6c680f3e",
+      "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
