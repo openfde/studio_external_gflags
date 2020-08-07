@@ -39,6 +39,30 @@
       "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "15a5f685_63ca44c0",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-08-07T18:53:08Z",
+      "side": 1,
+      "message": "Yes. This means \"modules in system partition are allowed to use libgflags\", and this is the default when apex_available is empty. If I don\u0027t specify this, modules in the system partition will fail to build.\n\n(Jiyong to confirm, this is my impression when reading go/Android.bp)",
+      "parentUuid": "ebdc9983_380d4812",
+      "range": {
+        "startLine": 26,
+        "startChar": 12,
+        "endLine": 26,
+        "endChar": 40
+      },
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
