@@ -63,6 +63,30 @@
       "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "801934d2_1ffa6553",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-07T18:54:23Z",
+      "side": 1,
+      "message": "no, i meant \"are there such modules?\" --- like i said, i thought the existing users were cuttlefish host tools?\n\ndid the build break without this?",
+      "parentUuid": "15a5f685_63ca44c0",
+      "range": {
+        "startLine": 26,
+        "startChar": 12,
+        "endLine": 26,
+        "endChar": 40
+      },
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
