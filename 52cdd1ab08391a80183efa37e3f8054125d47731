@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d1e3046_4f9766f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-07T18:46:58Z",
+      "side": 1,
+      "message": "yeah, i\u0027m struggling to think how static-only could hurt us...",
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ebdc9983_380d4812",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-07T18:46:58Z",
+      "side": 1,
+      "message": "do you actually need this? i thought it was only used for cuttlefish host stuff?",
+      "range": {
+        "startLine": 26,
+        "startChar": 12,
+        "endLine": 26,
+        "endChar": 40
+      },
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
