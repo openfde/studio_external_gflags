@@ -16,6 +16,23 @@
       "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05841c91_2da3ad0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-08-07T00:54:11Z",
+      "side": 1,
+      "message": "what\u0027s it needed for, and how are we going to deal with the inevitable API/ABI changes given what the google3 folks are like?\n\n(that is: \"i\u0027m not convinced this is a good idea, and i suspect we\u0027ll all live to regret it\" :-) )",
+      "revId": "97fb1b5e9527e08d283b3ee266301088e21d9391",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
