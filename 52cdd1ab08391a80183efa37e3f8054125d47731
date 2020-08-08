@@ -87,6 +87,30 @@
       "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6eb44cea_b15fbf72",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-08-08T00:24:22Z",
+      "side": 1,
+      "message": "Actually, you are right. I am going to drop this line.\n\nI do see some use cases for it: https://source.corp.google.com/search?q\u003dpackage:%5Eandroid$%20libgflags%20f:bp$%20-f:%5Edevice%2Fgoogle%2Fcuttlefish\nBut they can still be built without //apex_available:platform. I am starting to think that the apex_available mechanism doesn\u0027t work as what I expected.\n\nJiyong, do you know?",
+      "parentUuid": "801934d2_1ffa6553",
+      "range": {
+        "startLine": 26,
+        "startChar": 12,
+        "endLine": 26,
+        "endChar": 40
+      },
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
