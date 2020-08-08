@@ -111,6 +111,30 @@
       "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c635611a_82661054",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2020-08-08T00:29:33Z",
+      "side": 1,
+      "message": "Most of those are host tools or test binaries, but this one:\n\nhttps://android.googlesource.com/platform/frameworks/base/+/38edcd001afbf3185186c4366454bd8739331fc6/startop/view_compiler/Android.bp#64\n\nI didn\u0027t expect that to be built successfully, but it does. Maybe it is simply because the device binary is not included in the build?",
+      "parentUuid": "6eb44cea_b15fbf72",
+      "range": {
+        "startLine": 26,
+        "startChar": 12,
+        "endLine": 26,
+        "endChar": 40
+      },
+      "revId": "52cdd1ab08391a80183efa37e3f8054125d47731",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
