@@ -1,0 +1,9 @@
+Presubmit-Verified+2: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Code-Review+2: Elliott Hughes <enh@google.com>
+Autosubmit+1: Jiyong Park <jiyong@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Wed, 06 Jan 2021 00:07:32 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/gflags/+/1538843
+Project: platform/external/gflags
+Branch: refs/heads/master
