@@ -30,4 +30,5 @@ cc_library {
             "com.android.virt",
         ],
     },
+    min_sdk_version: "S",
 }
