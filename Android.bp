@@ -53,4 +53,9 @@ cc_library {
             "com.android.virt",
         ],
     },
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
 }
