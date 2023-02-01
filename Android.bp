@@ -21,8 +21,8 @@ license {
     ],
 }
 
-cc_library {
-    name: "libgflags",
+cc_defaults {
+    name: "gflags_defaults",
     host_supported: true,
     vendor_available: true,
     product_available: true,
@@ -53,4 +53,20 @@ cc_library {
             "com.android.virt",
         ],
     },
+}
+
+cc_library {
+    name: "libgflags",
+    defaults: ["gflags_defaults"],
+}
+
+cc_library {
+    name: "libgflags_cuttlefish",
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
+    defaults: ["gflags_defaults"],
+    visibility: ["//device/google/cuttlefish:__subpackages__"],
 }
