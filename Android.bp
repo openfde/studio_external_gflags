@@ -21,14 +21,17 @@ license {
     ],
 }
 
-cc_library {
-    name: "libgflags",
+cc_defaults {
+    name: "gflags_defaults",
     host_supported: true,
     vendor_available: true,
     product_available: true,
     recovery_available: true,
     ramdisk_available: true,
     vendor_ramdisk_available: true,
+    export_include_dirs: [
+        "android",
+    ],
     srcs: [
         "src/gflags.cc",
         "src/gflags_completions.cc",
@@ -44,13 +47,26 @@ cc_library {
         "-Wno-implicit-fallthrough",
         // gflags_completions.cc:326,327 have unannotated fall-through
     ],
-    export_include_dirs: [
-        "android",
-    ],
     static: {
         apex_available: [
             "com.android.gki.*",
             "com.android.virt",
         ],
     },
+}
+
+cc_library {
+    name: "libgflags",
+    defaults: ["gflags_defaults"],
+}
+
+cc_library {
+    name: "libgflags_cuttlefish",
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
+    defaults: ["gflags_defaults"],
+    visibility: ["//device/google/cuttlefish:__subpackages__"],
 }
