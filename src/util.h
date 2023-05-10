@@ -226,8 +226,6 @@ class Test {};
     }                                                                   \
   } while (0)
 
-#define GTEST_HAS_DEATH_TEST 1
-
 // -- path routines ----------------------------------------------------------
 
 // Tries to create the directory path as a temp-dir.  If it fails,
