@@ -42,6 +42,7 @@ cc_defaults {
         "-Wall",
         "-Werror",
         "-Wno-implicit-fallthrough",
+        "-Wno-cast-function-type-mismatch",
         // gflags_completions.cc:326,327 have unannotated fall-through
     ],
     export_include_dirs: [
